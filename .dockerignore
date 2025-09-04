@@ -1,0 +1,15 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+.env
+.env.*
+node_modules/
+.DS_Store
+**/.ipynb_checkpoints/
+data/*.db

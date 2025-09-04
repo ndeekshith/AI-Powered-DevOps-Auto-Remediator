@@ -1,0 +1,18 @@
+# LangChain Core
+langgraph
+langchain
+
+# Google Gemini Integration
+langchain_google_genai
+google-generativeai
+
+# Environment variables
+python-dotenv
+
+# (Optional) Tooling and Notification Libraries
+kubernetes
+slack_sdk
+pdpyras
+
+# Database
+pymongo
